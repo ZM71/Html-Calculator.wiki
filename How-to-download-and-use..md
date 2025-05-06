@@ -1,1 +1,1 @@
-1. Download the project zip file using the Code button on the project page. https://ibb.co/tTRkWsy4
+1. Download the project zip file using the Code button on the project page. ![]([![Gaming-Axe-github-code.png](https://i.postimg.cc/J7qbCxxC/Gaming-Axe-github-code.png)](https://postimg.cc/xqXkKKB6))
