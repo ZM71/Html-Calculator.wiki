@@ -1,1 +1,2 @@
 1. Download the project zip file using the Code button on the project page. [![Gaming-Axe-github-code.png](https://i.postimg.cc/J7qbCxxC/Gaming-Axe-github-code.png)](https://postimg.cc/xqXkKKB6)
+2. Click on download zip [![Gaming-Axe-github-download.png](https://i.postimg.cc/hPv7WBhV/Gaming-Axe-github-download.png)](https://postimg.cc/zVmfK4Cf)
