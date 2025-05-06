@@ -1,1 +1,1 @@
-1. Download the project zip file using the Code button on the project page. [](https://ibb.co/tTRkWsy4)
+1. Download the project zip file using the Code button on the project page. https://ibb.co/tTRkWsy4
